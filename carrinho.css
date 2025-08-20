@@ -1,0 +1,516 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background: #081832;
+}
+
+
+.logo {
+    width: 220px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+}
+
+#container {
+    width: 100%;
+    height: 80px;
+    background: #081832;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 0 0 2vw;
+    box-sizing: border-box;
+}
+
+#btnscabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 24px;
+    margin-left: 32px;
+}
+
+#btnscabecalho a {
+    color: #fff;
+    font-size: 1.2rem;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: color 0.2s;
+}
+
+#btnscabecalho a:hover {
+    color: #ff4c00;
+}
+
+#divcadastro {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: 32px;
+}
+
+.iconelogin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.iconelogin svg {
+    width: 32px;
+    height: 32px;
+}
+
+.btncadastro {
+    color: #fff;
+    font-size: 1rem;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 8px;
+}
+
+
+
+.fretegratis {
+    margin-top: 8vh;
+    background: #ff4c00;
+    color: #fff;
+    text-align: center;
+    font-size: 1.1rem;
+    padding: 8px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.carrinho-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    width: 90%;
+    margin: 32px auto 0 auto;
+    gap: 32px;
+}
+
+.carrinho-lista {
+    flex: 1;
+}
+
+.carrinho-lista h2 {
+    font-size: 1.3rem;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.preco {
+    float: right;
+    font-size: 1.3rem;
+    margin-right: 2%;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: -20px;
+}
+
+.item-carrinho {
+    background: #1e35a6;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+    padding: 12px 18px;
+    gap: 18px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.item-carrinho img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.item-info {
+    flex: 1;
+    margin-left: 12px;
+}
+
+.item-nome {
+    font-size: 1rem;
+    color: #fff;
+    line-height: 1.3;
+}
+
+.item-preco {
+    font-size: 1.1rem;
+    color: #fff;
+    font-weight: bold;
+    margin-left: 16px;
+}
+
+.resumo-pedido {
+    flex: 1;
+    background: #1e35a6;
+    border-radius: 18px;
+    padding: 24px 18px;
+    margin-top: 32px;
+    min-width: 260px;
+    max-width: 320px;
+}
+
+.resumo-pedido h4 {
+    margin-top: 0;
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.resumo-info div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 1rem;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.total-pedido {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 18px 0;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.valor-total {
+    color: #fff;
+}
+
+.btn-concluir {
+    width: 60%;
+    display: block;
+    margin: 18px auto 0 auto;
+    background: #ff4c00;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 16px 0;
+    font-size: 1.2rem;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.2s;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn-concluir:hover {
+    background: #e04300;
+}
+
+.linhalaranja {
+    width: 100%;
+    height: 24px;
+    background: #ff4c00;
+    margin: 32px 0 0 0;
+}
+
+#rodape {
+    background: #081832;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 32px 0 32px 0;
+    flex-wrap: wrap;
+}
+
+.navegacao,
+.SAC,
+#Newsletter {
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0 16px;
+    min-width: 220px;
+}
+
+.navegacao h1,
+.SAC h1,
+#Newsletter h1 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+}
+
+.navegacao ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navegacao li {
+    margin-bottom: 6px;
+    font-size: 1rem;
+}
+
+.navegacao a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.SAC p {
+    margin: 0 0 8px 0;
+    font-size: 1rem;
+}
+
+#Newsletter p {
+    margin-bottom: 12px;
+    font-size: 1rem;
+}
+
+.newsletter-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.emailrodape {
+    border-radius: 20px;
+    border: none;
+    padding: 10px 16px;
+    font-size: 1rem;
+    width: 180px;
+    margin-right: 8px;
+}
+
+.btn-newsletter {
+    background: #ff4c00;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 18px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-newsletter:hover {
+    background: #e04300;
+}
+
+.btn-rodape {
+    background: #1e35a6;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 18px;
+    margin: 6px 4px 0 0;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-family: inherit;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-rodape:hover {
+    background: #ff4c00;
+    color: #fff;
+}
+
+.newsletter-botoes {
+    margin-top: 18px;
+    text-align: left;
+}
+
+@media (min-width: 1101px) {
+    .logo img {
+        width: 180px;
+    }
+    #container {
+        height: 80px;
+        flex-direction: row;
+        padding: 0 0 0 2vw;
+    }
+    #btnscabecalho {
+        gap: 24px;
+        font-size: 1.2rem;
+    }
+    .carrinho-container {
+        flex-direction: row;
+        gap: 32px;
+        width: 90%;
+        margin: 32px auto 0 auto;
+    }
+    .carrinho-lista {
+        min-width: 320px;
+        max-width: 600px;
+    }
+    .resumo-pedido {
+        min-width: 260px;
+        max-width: 320px;
+        margin-top: 32px;
+    }
+    #rodape {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: flex-start;
+        padding: 32px 0 32px 0;
+    }
+}
+
+@media (max-width: 1100px) and (min-width: 551px) {
+    .logo img {
+        width: 140px;
+    }
+    #container {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 8px 2vw;
+    }
+    #btnscabecalho {
+        gap: 16px;
+        font-size: 1.1rem;
+        margin-left: 0;
+        margin-top: 8px;
+        flex-wrap: wrap;
+    }
+    .carrinho-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 16px;
+        width: 98vw;
+        margin: 24px auto 0 auto;
+    }
+    .carrinho-lista {
+        min-width: 220px;
+        max-width: 98vw;
+    }
+    .resumo-pedido {
+        min-width: 180px;
+        max-width: 320px;
+        margin-top: 24px;
+    }
+    #rodape {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: flex-start;
+        padding: 24px 8px;
+    }
+}
+
+@media (max-width: 550px) {
+    .logo img {
+        width: 100px;
+        height: auto;
+    }
+    #container {
+        flex-direction: column;
+        height: auto;
+        padding: 8px 0;
+        width: 100vw;
+    }
+    #btnscabecalho {
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-left: 0;
+        margin-top: 8px;
+        justify-content: center;
+        font-size: 1rem;
+    }
+    #divcadastro {
+        margin-right: 0;
+        margin-top: 8px;
+        justify-content: center;
+    }
+    .carrinho-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        width: 98vw;
+        margin: 16px auto 0 auto;
+    }
+    .carrinho-lista {
+        width: 100%;
+        min-width: 0;
+        max-width: 98vw;
+    }
+    .item-carrinho {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 12px 8px;
+    }
+    .item-carrinho img {
+        width: 90vw;
+        max-width: 120px;
+        height: auto;
+        margin-bottom: 8px;
+    }
+    .item-info {
+        margin-left: 0;
+        width: 100%;
+    }
+    .item-nome {
+        font-size: 1rem;
+        margin-bottom: 4px;
+    }
+    .item-preco {
+        font-size: 1rem;
+        margin-left: 0;
+        margin-bottom: 4px;
+    }
+    .resumo-pedido {
+        width: 100%;
+        min-width: 0;
+        max-width: 98vw;
+        margin-top: 16px;
+        padding: 16px 8px;
+    }
+    .resumo-pedido h4 {
+        font-size: 1rem;
+        margin-bottom: 10px;
+    }
+    .resumo-info div,
+    .total-pedido {
+        font-size: 0.95rem;
+    }
+    .btn-concluir {
+        font-size: 1rem;
+        padding: 10px 0;
+    }
+    #rodape {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 4vw;
+    }
+    .navegacao, .SAC, #Newsletter {
+        min-width: 0;
+        width: 100%;
+        margin-bottom: 16px;
+    }
+    .newsletter-form {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .emailrodape {
+        width: 100%;
+        margin-right: 0;
+    }
+    .btn-newsletter {
+        width: 100%;
+        padding: 10px 0;
+    }
+}

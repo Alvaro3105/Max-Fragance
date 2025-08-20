@@ -1,0 +1,433 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+    background-color: #081832;
+}
+
+#container {
+    width: 100%;
+    height: 105px;
+    background: #081832;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 0 0 2vw;
+    box-sizing: border-box;
+}
+
+.logo {
+    width: 220px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+}
+
+#btnscabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 24px;
+    margin-left: 32px;
+}
+
+#btnscabecalho a {
+    color: #fff;
+    font-size: 1.2rem;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: color 0.2s;
+}
+
+#btnscabecalho a:hover {
+    color: #ff4c00;
+}
+
+#divcadastro {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: 32px;
+}
+
+.iconelogin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.iconelogin svg {
+    width: 32px;
+    height: 32px;
+}
+
+.btncadastro {
+    color: #fff;
+    font-size: 1rem;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 8px;
+}
+
+#imageminicial {
+    width: 100%;
+    height: 70vh;
+    margin-top: 12vh;
+    background-image: linear-gradient(rgba(8, 24, 50, 0.2), rgba(8, 24, 50, 0.2)), url('imgs/carausandoperfume.png');
+    background-size: cover;
+    background-position: center;
+}
+
+#imageminicial h1 {
+    color: white;
+    font-size: 70px;
+    text-align: center;
+    padding-top: 25vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+#GabrielLeone {
+    width: 90%;
+    margin: 40px auto 0 auto;
+    display: flex;
+    background: #081832;
+    border-radius: 8px;
+    padding: 18px 24px;
+    align-items: flex-start;
+    gap: 32px;
+    box-sizing: border-box;
+}
+
+.imgleone img {
+    width: 320px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+
+.textoleone {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.textoleone p {
+    color: #fff;
+    font-size: 20px;
+    line-height: 1.5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+.destaque {
+    width: 90%;
+    margin: 18px auto 0 auto;
+    color: #fff;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #081832;
+    border-radius: 8px;
+    padding: 16px 24px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+#sobrebloco {
+    width: 90%;
+    margin: 24px auto 0 auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+.sobretexto {
+    flex: 1;
+    color: #fff;
+    font-size: 20px;
+    line-height: 1.4;
+    background: #081832;
+    border-radius: 24px 0 0 24px;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+.sobreimg img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 24px;
+    display: block;
+}
+
+#agradecimento {
+    background: #081832;
+    text-align: center;
+    padding: 32px 0 0 0;
+}
+
+#agradecimento h2 {
+    color: #ff4c00;
+    font-size: 2rem;
+    margin: 0 0 8px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+}
+
+#agradecimento p {
+    color: #ff4c00;
+    font-size: 1.3rem;
+    margin: 0 0 24px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.logo-central {
+    width: 320px;
+    max-width: 90vw;
+    margin: 0 auto 32px auto;
+    display: block;
+}
+
+.linhalaranja {
+    width: 100%;
+    height: 24px;
+    background: #ff4c00;
+    margin: 0;
+}
+
+#rodape {
+    background: #081832;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 32px 0 32px 0;
+    flex-wrap: wrap;
+}
+
+.navegacao,
+.SAC,
+#Newsletter {
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0 16px;
+    min-width: 220px;
+}
+
+.navegacao h1,
+.SAC h1,
+#Newsletter h1 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+}
+
+.navegacao ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navegacao li {
+    margin-bottom: 6px;
+    font-size: 1rem;
+}
+
+.navegacao a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+
+.SAC p {
+    margin: 0 0 8px 0;
+    font-size: 1rem;
+}
+
+#Newsletter p {
+    margin-bottom: 12px;
+    font-size: 1rem;
+}
+
+.newsletter-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.emailrodape {
+    border-radius: 20px;
+    border: none;
+    padding: 10px 16px;
+    font-size: 1rem;
+    width: 180px;
+    margin-right: 8px;
+}
+
+.btn-newsletter {
+    background: #ff4c00;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 18px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-newsletter:hover {
+    background: #e04300;
+}
+
+@media (min-width: 1101px) {
+    #container {
+        height: 105px;
+        flex-direction: row;
+        padding: 0 0 0 2vw;
+    }
+    #btnscabecalho {
+        gap: 24px;
+        font-size: 1.2rem;
+    }
+    #GabrielLeone,
+    #sobrebloco {
+        flex-direction: row;
+        gap: 32px;
+    }
+    .imgleone img,
+    .sobreimg img {
+        width: 320px;
+        height: 400px;
+    }
+    .logo img,
+    .logo-central {
+        width: 180px;
+        max-width: 320px;
+    }
+    #rodape {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: flex-start;
+        padding: 32px 0 32px 0;
+    }
+}
+
+/* entre 1100px e 550px */
+@media (max-width: 1100px) and (min-width: 551px) {
+    #container {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 8px 2vw;
+    }
+    #btnscabecalho {
+        gap: 16px;
+        font-size: 1.1rem;
+        margin-left: 0;
+        margin-top: 8px;
+        flex-wrap: wrap;
+    }
+    #GabrielLeone,
+    #sobrebloco {
+        flex-direction: row;
+        gap: 16px;
+    }
+    .imgleone img,
+    .sobreimg img {
+        width: 180px;
+        height: 220px;
+    }
+    .logo img,
+    .logo-central {
+        width: 140px;
+        max-width: 180px;
+    }
+    #rodape {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: flex-start;
+        padding: 24px 8px;
+    }
+    #imageminicial h1 {
+        font-size: 40px;
+        padding-top: 18vh;
+    }
+}
+
+/* abaixo de 550px */
+@media (max-width: 550px) {
+    #container {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 8px 2vw;
+    }
+    .logo img,
+    .logo-central {
+        width: 100px;
+        max-width: 120px;
+    }
+    #btnscabecalho {
+        gap: 8px;
+        font-size: 1rem;
+        margin-left: 0;
+        margin-top: 8px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    #divcadastro {
+        margin-right: 0;
+        margin-top: 8px;
+        justify-content: center;
+    }
+    #imageminicial {
+        height: 32vh;
+        margin-top: 8vh;
+    }
+    #imageminicial h1 {
+        font-size: 24px;
+        padding-top: 8vh;
+    }
+    #GabrielLeone,
+    #sobrebloco {
+        flex-direction: column;
+        gap: 12px;
+        padding: 8px 0;
+    }
+    .imgleone img,
+    .sobreimg img {
+        width: 98vw;
+        max-width: 320px;
+        height: auto;
+    }
+    .textoleone p,
+    .sobretexto {
+        font-size: 1rem;
+        padding: 8px;
+    }
+    .destaque {
+        font-size: 1rem;
+        padding: 8px;
+    }
+    #agradecimento h2 {
+        font-size: 1.1rem;
+    }
+    #agradecimento p {
+        font-size: 1rem;
+    }
+    #rodape {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 4vw;
+    }
+}

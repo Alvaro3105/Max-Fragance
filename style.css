@@ -1,0 +1,573 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+    background-color: #081832;
+}
+
+#container {
+    width: 100%;
+    height: 105px;
+    background: #081832;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 0 0 2vw;
+    box-sizing: border-box;
+}
+
+.logo {
+    width: 220px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+}
+
+#btnscabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 24px;
+    margin-left: 32px;
+}
+
+#btnscabecalho a {
+    color: #fff;
+    font-size: 1.2rem;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: color 0.2s;
+}
+
+#btnscabecalho a:hover {
+    color: #ff4c00;
+}
+
+#divcadastro {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: 32px;
+}
+
+.iconelogin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.iconelogin svg {
+    width: 32px;
+    height: 32px;
+}
+
+.btncadastro {
+    color: #fff;
+    font-size: 1rem;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 8px;
+}
+
+#containerimg {
+    width: 100%;
+    height: 45vh;background-image: url(imgs/ofertas.png);
+    background-size: cover;
+}
+
+.maisvendidos {
+    width: 100%;
+    margin: 32px 0 24px 0;
+    text-align: left;
+    padding-left: 32px;
+}
+
+.maisvendidos h1 {
+    color: #FFFFFF;
+    font-size: 30px;
+    font-family: "Inder", sans-serif;
+}
+
+#containerprodutos {
+    width: 100%;
+    margin-bottom: 1vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-around;
+    justify-content: space-around;
+    align-items: stretch;
+}
+
+#chanel {
+    width: 15.6%;
+    height: 55vh;
+    border-radius: 29px;
+    background-color: #0A1A81;
+}
+
+#chanel h2 {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-family: "Inder", sans-serif;
+    margin-left: 15%;
+}
+
+.valor {
+    width: 40%;
+    height: 5vh;
+    margin-left: 15%;
+    border-radius: 30px;
+    color: #FFFFFF;
+    background-color: #1E35A6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Comprar {
+    width: 40%;
+    height: 5vh;
+    border-radius: 30px;
+    margin-top: 2vh;
+    margin-left: 15%;
+    background-color: #FF4907;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Comprar,
+a {
+    color: white;
+    text-decoration: none;
+    font-family: "Inder", sans-serif;
+}
+
+#Essencial {
+    width: 15.6%;
+    height: 55vh;
+    border-radius: 30px;
+    background-color: #0A1A81;
+}
+
+
+#Essencial h2 {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-family: "Inder", sans-serif;
+    margin-left: 15%;
+}
+
+#theblend {
+    width: 15.6%;
+    height: 55vh;
+    border-radius: 30px;
+    background-color: #0A1A81;
+}
+
+
+#theblend h2 {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-family: "Inder", sans-serif;
+    margin-left: 15%;
+}
+
+#acqua {
+    width: 15.6%;
+    height: 55vh;
+    border-radius: 30px;
+    background-color: #0A1A81;
+}
+
+#acqua h2 {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-family: "Inder", sans-serif;
+    margin-left: 15%;
+}
+
+#novidade {
+    width: 100%;
+    min-height: 65vh;
+    margin-top: 15vh;
+    background-color: #081832;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 40px;
+    gap: 40px;
+}
+
+.imgnovidade img {
+    width: 400px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin-top: 1vh;
+}
+
+#novidade h1 {
+    color: #A44512;
+    font-size: 40px;
+    font-family: "Inder", sans-serif;
+    margin-bottom: 20px;
+}
+
+#novidade p {
+    color: #fff;
+    font-size: 30px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.Saibamais a {
+    display: inline-block;
+    background: #FF4907;
+    color: #fff;
+    font-size: 1.3rem;
+    font-family: "Inder", sans-serif;
+    padding: 16px 48px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+    margin-left: 25%;
+}
+
+.linhalaranja {
+    width: 100%;
+    height: 24px;
+    background: #ff4c00;
+    margin: 0;
+}
+
+#rodape {
+    background: #081832;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 32px 0 32px 0;
+    flex-wrap: wrap;
+}
+
+.navegacao,
+.SAC,
+#Newsletter {
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0 16px;
+    min-width: 220px;
+}
+
+.navegacao h1,
+.SAC h1,
+#Newsletter h1 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+}
+
+.navegacao ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navegacao li {
+    margin-bottom: 6px;
+    font-size: 1rem;
+}
+
+.navegacao a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.SAC p {
+    margin: 0 0 8px 0;
+    font-size: 1rem;
+}
+
+#Newsletter p {
+    margin-bottom: 12px;
+    font-size: 1rem;
+}
+
+.newsletter-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.emailrodape {
+    border-radius: 20px;
+    border: none;
+    padding: 10px 16px;
+    font-size: 1rem;
+    width: 180px;
+    margin-right: 8px;
+}
+
+.btn-newsletter {
+    background: #ff4c00;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 18px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-newsletter:hover {
+    background: #e04300;
+}
+
+@media (min-width: 1101px) {
+    #container {
+        height: 80px;
+        flex-direction: row;
+        padding: 0 0 0 2vw;
+    }
+
+    #btnscabecalho {
+        gap: 24px;
+        font-size: 1.2rem;
+    }
+
+    #containerprodutos {
+        flex-direction: row;
+        gap: 32px;
+    }
+
+    #chanel,
+    #Essencial,
+    #theblend,
+    #acqua {
+        width: 15.6%;
+        min-width: 220px;
+        max-width: 250px;
+        margin-bottom: 0;
+    }
+
+    .imgnovidade img {
+        width: 400px;
+        max-width: 400px;
+    }
+
+    #novidade {
+        flex-direction: row;
+        gap: 40px;
+        padding: 40px;
+    }
+
+    #rodape {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: flex-start;
+        padding: 32px 0 32px 0;
+    }
+}
+
+@media (max-width: 1100px) and (min-width: 551px) {
+    #container {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 8px 2vw;
+    }
+
+    #btnscabecalho {
+        gap: 16px;
+        font-size: 1.1rem;
+        margin-left: 0;
+        margin-top: 8px;
+        flex-wrap: wrap;
+    }
+
+    #containerprodutos {
+        flex-wrap: wrap;
+        gap: 16px;
+        justify-content: center;
+    }
+
+    #chanel,
+    #Essencial,
+    #theblend,
+    #acqua {
+        width: 45vw;
+        min-width: 160px;
+        max-width: 320px;
+        margin-bottom: 24px;
+        height: auto;
+    }
+
+    .imgnovidade img {
+        width: 220px;
+        max-width: 220px;
+    }
+
+    #novidade {
+        flex-direction: row;
+        gap: 16px;
+        padding: 24px;
+    }
+
+    #rodape {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: flex-start;
+        padding: 24px 8px;
+    }
+
+    .logo img {
+        width: 140px;
+    }
+
+    .Saibamais a {
+        margin-left: 0;
+        padding: 12px 24px;
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 550px) {
+    #container {
+        flex-direction: column;
+        height: auto;
+        padding: 8px 0;
+        width: 100vw;
+    }
+
+    .logo img {
+        width: 100px;
+        height: auto;
+    }
+
+    #btnscabecalho {
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-left: 0;
+        margin-top: 8px;
+        justify-content: center;
+        font-size: 1rem;
+    }
+
+    #divcadastro {
+        margin-right: 0;
+        margin-top: 8px;
+        justify-content: center;
+    }
+
+    .maisvendidos {
+        padding-left: 8px;
+    }
+
+    .maisvendidos h1 {
+        font-size: 1.1rem;
+    }
+
+    #containerprodutos {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    #chanel,
+    #Essencial,
+    #theblend,
+    #acqua {
+        width: 90vw;
+        max-width: 320px;
+        min-width: 140px;
+        margin-bottom: 16px;
+        height: auto;
+    }
+
+    #chanel h2,
+    #Essencial h2,
+    #theblend h2,
+    #acqua h2 {
+        font-size: 1rem;
+        margin-left: 8px;
+    }
+
+    .valor,
+    .Comprar {
+        width: 80%;
+        margin-left: 10%;
+        font-size: 1rem;
+        height: 40px;
+    }
+
+    .imgnovidade img {
+        width: 90vw;
+        max-width: 320px;
+        height: auto;
+        margin-top: 0;
+    }
+
+    #novidade {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 4vw;
+    }
+
+    #novidade h1 {
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+    }
+
+    #novidade p {
+        font-size: 1rem;
+        margin-bottom: 16px;
+    }
+
+    .Saibamais a {
+        margin-left: 0;
+        padding: 10px 18px;
+        font-size: 1rem;
+    }
+
+    #rodape {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px 4vw;
+    }
+
+    .navegacao,
+    .SAC,
+    #Newsletter {
+        min-width: 0;
+        width: 100%;
+        margin-bottom: 16px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .emailrodape {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .btn-newsletter {
+        width: 100%;
+        padding: 10px 0;
+    }
+}
