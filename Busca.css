@@ -9,6 +9,11 @@ body {
     background: #081832;
 }
 
+img,
+svg {
+    max-width: 100%;
+    height: auto;
+}
 
 .logo {
     width: 220px;
@@ -24,13 +29,12 @@ body {
 
 #container {
     width: 100%;
-    height: 80px;
+    min-height: 80px;
     background: #081832;
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    padding: 0 0 0 2vw;
-    box-sizing: border-box;
+    padding: 0 2vw;
 }
 
 #btnscabecalho {
@@ -47,10 +51,11 @@ body {
     font-size: 1.2rem;
     text-decoration: none;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    transition: color 0.2s;
+    transition: color .2s;
 }
 
-#btnscabecalho a:hover {
+#btnscabecalho a:hover,
+#btnscabecalho a:focus-visible {
     color: #ff4c00;
 }
 
@@ -80,25 +85,24 @@ body {
     margin-left: 8px;
 }
 
-
-
 .barra-pesquisa {
     width: 100%;
-    margin: 18px auto 0 auto;
+    margin: 18px auto 0;
     background: #1e35a6;
     display: flex;
     align-items: center;
-    padding: 8px 18px;
+    padding: 12px 18px;
     gap: 8px;
     justify-content: center;
 }
 
 .barra-pesquisa input {
-    width: 50%;
+    width: min(720px, 70%);
+    min-height: 42px;
     padding: 8px 16px;
     border-radius: 10px;
     border: none;
-    font-size: 1.1rem;
+    font-size: 1.05rem;
     outline: none;
 }
 
@@ -106,8 +110,7 @@ body {
     background: none;
     border: none;
     cursor: pointer;
-    padding: 0;
-    margin-left: 8px;
+    padding: 6px;
     display: flex;
     align-items: center;
 }
@@ -117,21 +120,22 @@ body {
     height: 32px;
 }
 
-.NossosProdutos h1{
+.NossosProdutos h1 {
     color: #ff4c00;
-    font-size: 32px;
+    font-size: clamp(1.6rem, 4vw, 2rem);
     margin-left: 4%;
-    margin-top: 7vh;
+    margin-top: 48px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .grade-produtos {
-    width: 100%;
+    width: min(1200px, 96%);
     margin: 0 auto;
 }
 
 .linha-produtos {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 32px;
     margin: 32px 0;
@@ -140,17 +144,17 @@ body {
 .produto {
     background: #1e35a6;
     border-radius: 18px;
-    padding: 18px 18px 24px 18px;
-    width: 220px;
+    padding: 18px 18px 24px;
+    width: min(220px, 100%);
     display: flex;
     flex-direction: column;
     align-items: center;
-    box-sizing: border-box;
 }
 
 .produto img {
     width: 180px;
-    height: 180px;
+    max-width: 100%;
+    aspect-ratio: 1;
     object-fit: cover;
     border-radius: 12px;
     margin-bottom: 12px;
@@ -184,11 +188,12 @@ body {
     text-align: center;
     text-decoration: none;
     cursor: pointer;
-    transition: background 0.2s;
+    transition: background .2s;
     display: block;
 }
 
-.btn-comprar:hover {
+.btn-comprar:hover,
+.btn-comprar:focus-visible {
     background: #e04300;
 }
 
@@ -196,17 +201,15 @@ body {
     width: 100%;
     height: 24px;
     background: #ff4c00;
-    margin: 0 0 0 0;
 }
-
-/* rodape */
 
 #rodape {
     background: #081832;
     display: flex;
     justify-content: space-around;
     align-items: flex-start;
-    padding: 32px 0 32px 0;
+    gap: 24px;
+    padding: 32px 20px;
     flex-wrap: wrap;
 }
 
@@ -215,8 +218,8 @@ body {
 #Newsletter {
     color: #fff;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    margin: 0 16px;
     min-width: 220px;
+    flex: 1 1 220px;
 }
 
 .navegacao h1,
@@ -238,17 +241,13 @@ body {
 }
 
 .navegacao a {
-    color: #FFFFFF;
+    color: #fff;
     text-decoration: none;
 }
 
-.SAC p {
-    margin: 0 0 8px 0;
-    font-size: 1rem;
-}
-
+.SAC p,
 #Newsletter p {
-    margin-bottom: 12px;
+    margin: 0 0 8px;
     font-size: 1rem;
 }
 
@@ -263,8 +262,7 @@ body {
     border: none;
     padding: 10px 16px;
     font-size: 1rem;
-    width: 180px;
-    margin-right: 8px;
+    width: min(180px, 100%);
 }
 
 .btn-newsletter {
@@ -273,11 +271,121 @@ body {
     border: none;
     border-radius: 20px;
     padding: 10px 18px;
-    font-size: 1.2rem;
+    font-size: 1.1rem;
     cursor: pointer;
-    transition: background 0.2s;
+    transition: background .2s;
 }
 
-.btn-newsletter:hover {
+.btn-newsletter:hover,
+.btn-newsletter:focus-visible {
     background: #e04300;
+}
+
+@media (max-width: 900px) {
+    #container {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 12px 20px;
+    }
+
+    .logo {
+        width: auto;
+        height: auto;
+    }
+
+    .logo img {
+        width: 140px;
+    }
+
+    #btnscabecalho {
+        order: 3;
+        flex-basis: 100%;
+        margin: 12px 0 0;
+        gap: 14px 20px;
+        flex-wrap: wrap;
+    }
+
+    #divcadastro {
+        margin-left: auto;
+        margin-right: 0;
+    }
+
+    .barra-pesquisa input {
+        width: min(650px, 85%);
+    }
+}
+
+@media (max-width: 550px) {
+    #container {
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .logo img {
+        width: 110px;
+    }
+
+    #btnscabecalho {
+        font-size: .95rem;
+        gap: 8px 14px;
+    }
+
+    #btnscabecalho a {
+        font-size: .95rem;
+    }
+
+    #divcadastro {
+        margin: 10px 0 0;
+    }
+
+    .barra-pesquisa {
+        padding: 10px 12px;
+    }
+
+    .barra-pesquisa input {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .NossosProdutos h1 {
+        margin-left: 16px;
+        margin-top: 32px;
+    }
+
+    .grade-produtos {
+        width: calc(100% - 24px);
+    }
+
+    .linha-produtos {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        margin: 22px 0;
+    }
+
+    .produto {
+        width: min(100%, 340px);
+    }
+
+    #rodape {
+        flex-direction: column;
+        padding: 24px 16px;
+    }
+
+    .navegacao,
+    .SAC,
+    #Newsletter {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .emailrodape,
+    .btn-newsletter {
+        width: 100%;
+    }
 }
